@@ -24,8 +24,8 @@ ATTACK: shoot the gun at any part of the enemy (head, torso, legs, arms) each pa
 	ATTACKING THE ARMS: 20% damage if hit PLUS opponent aim decreases by 10%. 30% base chance to hit.
 	ATTACKING THE TORSO: 40% damage if hit. 50% base chance to hit.
 	ATTACKING THE LEGS: 20% damage if hit PLUS opponent misses a turn to heal. 30% base chance to hit.
-
 	Each gun has a specific amount of ammo it can hold. if you run out, you miss a turn to reload.
+
 SPELLS: cast a spell with the wand. spells can affect you positively, affect your opponent negatively, or if opponent is weak enough you can use a finisher.
 	the more you cast spells, the more powerful your spells get and the more spells you learn.. spells do not use up a turn, but you can only use one spell per turn. (level up system)
 	SPELLS YOU CAN CAST:
