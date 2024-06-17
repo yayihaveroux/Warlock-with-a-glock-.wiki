@@ -1,5 +1,3 @@
-**# STORY DRAFT**
-
 STORYLINE:
 I came up with a basic idea yesterday which I thought could be a funny idea. pretty much, wizards accidentally open a portal to the wrong place, which just so happens to be a Walmart where a true patriotic American was trying to buy some ammo and a gun, because walmarts sell those apparently. he falls into the portal and is now stuck in this fantasy world. The wizards attempt to kill him because hes a strange outsider, but he pulls out the gun he was going to buy and shoots the wizards. He steals a wand and ventures out into the world to find the wizard king and hold him at gun point so he makes a portal to send you home. the story has multiple endings depending on how many wizards you manage to kill on your journey. 
 
@@ -53,12 +51,10 @@ RUN AWAY: if you feel you might die, you can attempt to run. your chance of succ
    / _/J
   |_|
 
-
       ,_________
      Y II_____==|
      )  /J
     /__/
-
 
                  ___
                 [_-_]
@@ -66,14 +62,12 @@ RUN AWAY: if you feel you might die, you can attempt to run. your chance of succ
      |       _     ___|_.......-------=
      |__...'' / /J|  |
              /_/   \__\
- 
 
                       _,______________________________,
        _______..... Y.____|___|______________________|
       |             _____.......------'
       |        ..'''   J
       |___...''
-
 
 FOR number IN firerate:
 	roll for accuracy (0.0, 1.0) and compare
