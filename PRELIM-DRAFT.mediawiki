@@ -57,7 +57,6 @@ RUN AWAY: if you feel you might die, you can attempt to run. your chance of succ
      Y II_____==|
      )  /J
     /__/
-
                  ___
                 [_-_]
       _________,-'-'--_______/|
