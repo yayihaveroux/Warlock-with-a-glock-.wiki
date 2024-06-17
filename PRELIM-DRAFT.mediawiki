@@ -46,9 +46,7 @@ ITEMS: you will find various items as you travel. different items have different
 	HELMET: can absorb 70% of one hit to the head.
 	SCOPE: increases accuracy by 40% (very rare find, if you get hit in the arms it breaks and cannot be repaired.)
 
-RUN AWAY: if you feel you might die, you can a ttempt to run. your chance of success is dependent on enemy health percentage.
-
-ASCII's below break when not in editor
+RUN AWAY: if you feel you might die, you can attempt to run. your chance of success is dependent on enemy health percentage.
 
       __ _______,
     _Y__]-------'
