@@ -71,6 +71,5 @@ RUN AWAY: if you feel you might die, you can attempt to run. your chance of succ
 FOR number IN firerate:
 	roll for accuracy (0.0, 1.0) and compare
 	roll for areaAccuracy (0.0, 1.0) and compare
-
 	if both are green, hit landed.
 	enemy health = enemy health - attack
