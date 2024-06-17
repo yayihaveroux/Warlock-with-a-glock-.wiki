@@ -48,6 +48,7 @@ ITEMS: you will find various items as you travel. different items have different
 
 RUN AWAY: if you feel you might die, you can a ttempt to run. your chance of success is dependent on enemy health percentage.
 
+ASCII's below break when not in editor
 
       __ _______,
     _Y__]-------'
